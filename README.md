@@ -21,10 +21,4 @@ daily    = ["T3 Code", "pstack", "mattpocock-skills", "uv", "bun", "shadcn/ui"]
 
 ### Stack
 
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cspring%2Cpy%2Cts%2Creact%2Cnextjs%2Ctailwind%2Cnodejs%2Cbun%2Clinux%2Cgit%2Cbash&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java%2Cspring%2Cpy%2Cts%2Creact%2Cnextjs%2Ctailwind%2Cnodejs%2Cbun%2Clinux%2Cgit%2Cbash&theme=light" />
-    <img alt="Stack icons" src="https://skillicons.dev/icons?i=java%2Cspring%2Cpy%2Cts%2Creact%2Cnextjs%2Ctailwind%2Cnodejs%2Cbun%2Clinux%2Cgit%2Cbash&theme=dark" />
-  </picture>
-</p>
+![Stack icons](https://skillicons.dev/icons?i=java,spring,py,ts,react,nextjs,tailwind,nodejs,bun,linux,git,bash&theme=dark)
