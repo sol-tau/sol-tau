@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="360" viewBox="0 0 840 360" fill="none" role="img" aria-labelledby="card-title">
+<title id="card-title">Layer stack: an Effect program on top of agents, skills, memory and tooling layers</title>
+<defs>
+<pattern id="iso" patternUnits="userSpaceOnUse" x="6" y="15" width="40" height="20"><circle cx="10" cy="5" r="0.9" fill="#2B323D"/><circle cx="30" cy="15" r="0.9" fill="#2B323D"/></pattern>
+<linearGradient id="fade-x" gradientUnits="userSpaceOnUse" x1="282" y1="0" x2="632" y2="0"><stop offset="0%" stop-color="#0D1117" stop-opacity="1"/><stop offset="20%" stop-color="#0D1117" stop-opacity="0"/><stop offset="80%" stop-color="#0D1117" stop-opacity="0"/><stop offset="100%" stop-color="#0D1117" stop-opacity="1"/></linearGradient>
+<linearGradient id="fade-y" gradientUnits="userSpaceOnUse" x1="0" y1="1" x2="0" y2="359"><stop offset="0%" stop-color="#0D1117" stop-opacity="1"/><stop offset="14%" stop-color="#0D1117" stop-opacity="0"/><stop offset="86%" stop-color="#0D1117" stop-opacity="0"/><stop offset="100%" stop-color="#0D1117" stop-opacity="1"/></linearGradient>
+</defs>
+<rect x="0.5" y="0.5" width="839" height="359" rx="12" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
+<rect x="282" y="1" width="350" height="358" fill="url(#iso)"/>
+<rect x="282" y="1" width="350" height="358" fill="url(#fade-x)"/>
+<rect x="282" y="1" width="350" height="358" fill="url(#fade-y)"/>
+<line x1="39.5" y1="356" x2="801" y2="356" stroke="#262C36" stroke-width="6" stroke-dasharray="1 7" shape-rendering="crispEdges"/>
+<line x1="55.5" y1="354" x2="777" y2="354" stroke="#3D444D" stroke-width="10" stroke-dasharray="1 39" shape-rendering="crispEdges"/>
+<polygon points="336,260 456,320 456,326 336,266" fill="#10151C" stroke="#3D444D" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="456,320 576,260 576,266 456,326" fill="#0B0F14" stroke="#3D444D" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="456,200 576,260 456,320 336,260" fill="#151B23" stroke="#3D444D" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="336,220 456,280 456,286 336,226" fill="#10151C" stroke="#3D444D" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="456,280 576,220 576,226 456,286" fill="#0B0F14" stroke="#3D444D" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="456,160 576,220 456,280 336,220" fill="#151B23" stroke="#3D444D" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="336,180 456,240 456,246 336,186" fill="#10151C" stroke="#3D444D" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="456,240 576,180 576,186 456,246" fill="#0B0F14" stroke="#3D444D" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="456,120 576,180 456,240 336,180" fill="#151B23" stroke="#3D444D" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="336,140 456,200 456,206 336,146" fill="#10151C" stroke="#3D444D" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="456,200 576,140 576,146 456,206" fill="#0B0F14" stroke="#3D444D" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="456,80 576,140 456,200 336,140" fill="#151B23" stroke="#3D444D" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="336,100 456,160 456,166 336,106" fill="#10151C" stroke="#3D444D" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="456,160 576,100 576,106 456,166" fill="#0B0F14" stroke="#3D444D" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="456,40 576,100 456,160 336,100" fill="#28252D" stroke="#FF6B4A" stroke-width="1.25" stroke-linejoin="round"/>
+<path d="M336 106V140M336 146V180M336 186V220M336 226V260M576 106V140M576 146V180M576 186V220M576 226V260M456 166V200M456 206V240M456 246V280M456 286V320" stroke="#3D444D" stroke-width="1" stroke-dasharray="2 2"/>
+<path d="M396 94 L424.8 108.4 Q432 112 439.2 108.4 L472.8 91.6 Q480 88 487.2 91.6 L516 106" stroke="#FF6B4A" stroke-width="1.25" stroke-linecap="round"/>
+<ellipse cx="396" cy="94" rx="5" ry="2.5" fill="#28252D" stroke="#FF6B4A" stroke-width="1.25"/>
+<ellipse cx="456" cy="100" rx="6" ry="3" fill="#28252D" stroke="#FF6B4A" stroke-width="1.25"/>
+<ellipse cx="456" cy="100" rx="2.4" ry="1.2" fill="#FF6B4A"/>
+<ellipse cx="516" cy="106" rx="5" ry="2.5" fill="#FF6B4A"/>
+<line x1="582" y1="100" x2="600" y2="100" stroke="#3D444D" stroke-width="1"/>
+<line x1="582" y1="140" x2="600" y2="140" stroke="#3D444D" stroke-width="1"/>
+<line x1="582" y1="180" x2="600" y2="180" stroke="#3D444D" stroke-width="1"/>
+<line x1="582" y1="220" x2="600" y2="220" stroke="#3D444D" stroke-width="1"/>
+<line x1="582" y1="260" x2="600" y2="260" stroke="#3D444D" stroke-width="1"/>
+<circle cx="576" cy="100" r="3" fill="#FF6B4A" stroke="#0D1117" stroke-width="1.5"/>
+<circle cx="576" cy="140" r="3" fill="#8B949E" stroke="#0D1117" stroke-width="1.5"/>
+<circle cx="576" cy="180" r="3" fill="#8B949E" stroke="#0D1117" stroke-width="1.5"/>
+<circle cx="576" cy="220" r="3" fill="#8B949E" stroke="#0D1117" stroke-width="1.5"/>
+<circle cx="576" cy="260" r="3" fill="#8B949E" stroke="#0D1117" stroke-width="1.5"/>
+<line x1="104" y1="180.5" x2="296" y2="180.5" stroke="#262C36" stroke-width="1"/>
+<text x="40" y="44" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.8" xml:space="preserve"><tspan fill="#A9B4C0">FIG. 1</tspan><tspan fill="#7D8590"> &#183; LAYER STACK</tspan></text>
+<text x="800" y="44" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.4" fill="#A9B4C0" xml:space="preserve">sol-tau</text>
+<text x="40" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="-0.2" fill="#E6EDF3" xml:space="preserve">The program is Effect.</text>
+<text x="40" y="134" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="-0.2" fill="#A9B4C0" xml:space="preserve">Everything else is a Layer.</text>
+<text x="40" y="184" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.4" fill="#7D8590" xml:space="preserve">stack.ts</text>
+<text x="40" y="210" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" xml:space="preserve"><tspan fill="#7D8590">const </tspan><tspan fill="#E6EDF3">Live</tspan><tspan fill="#7D8590"> = </tspan><tspan fill="#A9B4C0">Layer.mergeAll</tspan><tspan fill="#7D8590">(</tspan></text>
+<text x="56" y="231" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" xml:space="preserve"><tspan fill="#E6EDF3">Tooling</tspan><tspan fill="#7D8590">, </tspan><tspan fill="#E6EDF3">Memory</tspan><tspan fill="#7D8590">, </tspan><tspan fill="#E6EDF3">Skills</tspan><tspan fill="#7D8590">, </tspan><tspan fill="#E6EDF3">Agents</tspan></text>
+<text x="40" y="252" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" xml:space="preserve"><tspan fill="#7D8590">)</tspan></text>
+<text x="40" y="284" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" xml:space="preserve"><tspan fill="#FF6B4A">program</tspan><tspan fill="#7D8590">.</tspan><tspan fill="#A9B4C0">pipe</tspan><tspan fill="#7D8590">(</tspan><tspan fill="#A9B4C0">Effect.provide</tspan><tspan fill="#7D8590">(</tspan><tspan fill="#E6EDF3">Live</tspan><tspan fill="#7D8590">))</tspan></text>
+<text x="40" y="328" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.8" fill="#7D8590" xml:space="preserve">35.68&#176;N</text>
+<text x="126" y="328" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.8" fill="#7D8590" xml:space="preserve">139.77&#176;E</text>
+<text x="800" y="328" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.8" fill="#7D8590" xml:space="preserve">TOKYO &#183; UTC+9</text>
+<text x="608" y="104" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.8" fill="#7D8590" xml:space="preserve">04</text>
+<text x="632" y="104" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.8" fill="#FF6B4A" xml:space="preserve">PROGRAM</text>
+<text x="608" y="121" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#E6EDF3" xml:space="preserve">Effect<tspan fill="#7D8590"> &#183; </tspan>TypeScript</text>
+<text x="608" y="144" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.8" fill="#7D8590" xml:space="preserve">03</text>
+<text x="632" y="144" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.8" fill="#A9B4C0" xml:space="preserve">AGENTS</text>
+<text x="608" y="161" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#E6EDF3" xml:space="preserve">T3 Code</text>
+<text x="608" y="184" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.8" fill="#7D8590" xml:space="preserve">02</text>
+<text x="632" y="184" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.8" fill="#A9B4C0" xml:space="preserve">SKILLS</text>
+<text x="608" y="201" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#E6EDF3" xml:space="preserve">pstack<tspan fill="#7D8590"> &#183; </tspan>mattpocock-skills</text>
+<text x="608" y="224" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.8" fill="#7D8590" xml:space="preserve">01</text>
+<text x="632" y="224" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.8" fill="#A9B4C0" xml:space="preserve">MEMORY</text>
+<text x="608" y="241" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#E6EDF3" xml:space="preserve">Nowledge Mem</text>
+<text x="608" y="264" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.8" fill="#7D8590" xml:space="preserve">00</text>
+<text x="632" y="264" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.8" fill="#A9B4C0" xml:space="preserve">TOOLING</text>
+<text x="608" y="281" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#E6EDF3" xml:space="preserve">uv<tspan fill="#7D8590"> &#183; </tspan>bun<tspan fill="#7D8590"> &#183; </tspan>shadcn/ui</text>
+</svg>
