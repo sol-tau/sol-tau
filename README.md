@@ -1,44 +1,30 @@
 # &nbsp;&nbsp;&nbsp;&nbsp; 👋
 
-**`College Students in China, on my way to be a full stack developer`**  
+**`Software dev in Japan, into AI, Effect, and modern dev tools`**
 
 ---
 
-### 🧰 Languages and Tools
+Hey, I'm Tony. I'm a software developer based in Japan.
 
-<img align="left" alt="Java" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"/>
-<img align="left" alt="Spring" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" />
-<img align="left" alt="TypeScript" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg" />
-<img align="left" alt="Git" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
-<img align="left" alt="Linux" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" />
-<img align="left" alt="HTML" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-plain.svg" />
-<img align="left" alt="CSS" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-plain.svg" />
-<img align="left" alt="JavaScript" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg" />
-<img align="left" alt="React" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" />
-<img align="left" alt="NodeJS" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" />
-<img align="left" alt="Python" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-plain.svg" />
-<img align="left" alt="C++" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-line.svg" />
-<img align="left" alt="GitHub" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" />
-<img align="left" alt="Bash" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" />
-<br />
+I started out on the backend with Java and Spring, then moved into full-stack web work with Python, TypeScript, React, and Next.js. Lately I've been really into Effect on the TypeScript side, plus everything around AI and coding agents. Big fan of T3 Code, and I use pstack and mattpocock-skills pretty much every day.
 
-#
----
+I prefer keeping things simple and reusing good tools instead of writing everything from scratch. Most of my recent work is in private repos, so the public stuff here is mostly older side projects and dotfiles.
 
-Hello there! I'm 孙涛 (Sun Tao), a college student from China with a strong passion for web development. 💻  
+If you're into Effect or AI coding workflows, feel free to say hi. You can also find me at [tony-homepage.vercel.app](https://tony-homepage.vercel.app/).
 
-My goal is to become a skilled full-stack web developer, constantly improving my knowledge and skills in this exciting field.  
-It all started with my deep curiosity for coding, which led me to explore various programming languages and frameworks.  
-I excel in Java and enjoy creating robust back-end functionalities using Spring Boot.  
+```toml
+location = "Japan"
+role     = "Software Developer"
+into     = ["Effect", "AI & coding agents", "modern web UI"]
+daily    = ["T3 Code", "pstack", "mattpocock-skills", "uv", "bun", "shadcn/ui"]
+```
 
-At the moment, I don't have any standout projects to showcase as my main focus has been on back-end web development.
-While my primary focus has been on back-end development, I also have a keen interest in front-end development.
-I've dabbled with Vue.js and its concepts and I'm eager to take my skills to the next level.
-Next.js has caught my attention, and I'm excited to explore its capabilities and leverage it for my web development projects.  
+### Stack
 
-My GitHub profile reflects my commitment to personal growth and collaboration.
-I continuously explore new technologies and stay updated with industry trends to enhance my learning journey.
-If you share the same passion for web development and enjoy collaborating with like-minded individuals, I would be thrilled to connect with you. Let's exchange ideas, share knowledge, and embark on exciting coding adventures together!
-
-Thank you for taking the time to learn a bit about me. Let's connect on GitHub and explore the limitless possibilities of web development! 🚀
-
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,py,ts,react,nextjs,tailwind,nodejs,bun,linux,git,bash&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,spring,py,ts,react,nextjs,tailwind,nodejs,bun,linux,git,bash&theme=light" />
+    <img alt="Stack icons" src="https://skillicons.dev/icons?i=java,spring,py,ts,react,nextjs,tailwind,nodejs,bun,linux,git,bash&theme=dark" />
+  </picture>
+</p>
